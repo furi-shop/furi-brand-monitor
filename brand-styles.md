@@ -17,28 +17,28 @@
 | couture BY ROJITA | couturebyrojita.official | ROJITA 姊妹線，復古女性味的大人甜、優雅與甜美並存（品牌資料庫引官方概念 Elegants Sweetness，待官網複核） | 甜妹、約會穿搭、清楚系（依商品） | 2026-12-26 |
 | axes femme | axesfemme_official | 歐洲復古日常、古典裝飾女性味（品牌資料庫概念文＋社長訪談：クラシカル中心） | 森系、洛麗塔（kawaii/Chalmiere 線）、甜妹（依商品） | 2026-12-23 |
 | Re❤Amour | reamour.official | 重溫當年心動、大人也能穿的可愛（SHIBUYA109 官方開店文） | 甜妹、量產型（依商品）、約會穿搭 | 2026-12-23 |
-| Magia Charm | magiacharm_official | 待查 | | |
+| Magia Charm | magiacharm_official | 2025年原宿發表、魔法少女的閃耀與變身感帶入日常（官方概念轉載：讓自己變成最可愛模樣的魔法護身符） | 甜妹、量產型（依商品，推活小物不套風格詞） | 2026-12-29 |
 | TITTY&CO. | tittyandco_com | 法式少女、日常好搭的大人可愛（2022 重塑後定位，品牌資料庫轉載，待官網複核） | 清楚系、甜妹、約會穿搭 | 2026-12-26 |
-| RomeRitual | romeritual | 待查 | | |
+| RomeRitual | romeritual | 待查（2026-12-29 再查仍無官方概念文） | | |
 | Rilly émulie | rilly_emulie_official | 可憐少女感中帶一點大人色氣（活動報導引品牌概念：いつもトキメクかわいい女の子のままで，待官網複核） | 甜妹、量產型（依商品）、約會穿搭 | 2026-12-25 |
-| abc une face / PARK East | parkeast_official | 待查 | | |
+| abc une face / PARK East | parkeast_official | 待查（2026-12-29 再查仍無官方概念文） | | |
 | apres jour | apres_jour | 平價趨勢休閒、抓女生當下想穿的可愛（品牌資料庫引官方概念） | 甜妹、清楚系、約會穿搭（依商品，不直接貼量產型） | 2026-12-27 |
 | MAJESTIC LEGON | majesticlegon_official | Girl 到 Lady、大人可愛女性味（官方概念文轉載：Lady in the next stage） | 清楚系、甜妹、約會穿搭、御姐（成熟款） | 2026-12-23 |
 | NOMAE | nomae_jp | 「照鏡子會小小開心的衣服」、穿上多一點自信的日常女性味（官方標語轉載，one way 同公司原創品牌） | 甜妹、清楚系、約會穿搭（依商品，不貼量產型） | 2026-12-28 |
 | Me roir | meroir_official | 法式少女、古典浪漫（官方展示會概念） | 清楚系、甜妹、芭蕾風（商品符合時） | 2026-12-21 |
-| nyan Me | nyanme_official | 待查 | | |
+| nyan Me | nyanme_official | 2025年新牌、甜地雷/量產型、貓咪世界觀（品牌資料庫引官方概念） | 地雷系、量產型、甜妹（依商品） | 2026-12-29 |
 | jouetie | jouetie_official | MIX GIRL，街頭為底混復古/搖滾/模式/浪漫（官方新聞稿） | 亞文化、Y2K（依商品） | 2026-12-25 |
 | F i.n.t | fi.n.t_official | 復古少女，50～70年代古典古著設計混趨勢（官方通販概念轉載） | 森系、甜妹、約會穿搭（不貼量產型） | 2026-12-27 |
 | M me eme | m.me.eme_official | 甜美中藏強勢的 SWEET LUXURY、公主感（官網概念文） | 甜妹、約會穿搭、量產型（依商品） | 2026-12-26 |
-| Doll mim | dollmim.official | 待查 | | |
+| Doll mim | dollmim.official | 待查（OLIVE des OLIVE旗下Miko製作線，2026-12-29 查無官方概念文） | | |
 | GRL | grl_official | 平價快時尚、流行女性味＋韓系多風格（品牌概念：全身平價配齊） | 清楚系、甜妹、學院風、約會穿搭（依商品） | 2026-12-21 |
 | Secret Honey | secrethoney_official | LA 風復古少女、可愛中帶一點大人感（官方品牌介紹） | 量產型、甜妹、學院風（制服感商品時） | 2026-12-21 |
 | Malymoon | malymoon1991 | 高階costume服裝品牌、女性化甜美又性感、女僕/兔女郎/制服整套造型（官方新聞稿）；文案須標明服裝/cosplay用途、非日常穿搭 | 制服感、甜妹、辣妹（性感款；不貼洛麗塔） | 2026-12-24 |
 | BUNNY APARTMENT | bunny_apartment | 選品店/傘下多品牌（ANDGEEBEE、Honey Cinnamon、Rosé Muse 等），非單一風格品牌 | 依實際子品牌定位選詞，不用店名套風格詞 | 2026-12-28 |
 | one after another NICECLAUP | niceclaup_official_ | 從甜美 Girl 走向優雅 Lady、有故事感（品牌簡介文轉載，待官方頁複核） | 清楚系、甜妹、約會穿搭、御姐（成熟款） | 2026-12-22 |
 | Hémell | hemell_official | 待查 | | |
-| Jamie エーエヌケー | jamieank | 待查 | | |
-| VOLCAN&APHRODITE | volcan_official | 待查 | | |
+| Jamie エーエヌケー | jamieank | 「喜歡的事更自由」、獨自亞文化提案、街頭混壞女孩感（官方新聞稿概念文） | 亞文化、地雷系、暗黑系（依商品） | 2026-12-29 |
+| VOLCAN&APHRODITE | volcan_official | 地雷系/亞文化/Y2K混搭、無性別街頭（店鋪報導與品牌資料庫，待官網複核） | 地雷系、亞文化、Y2K（依商品） | 2026-12-29 |
 | IMVAL | imperfect_valkyrie | QOOZA 反派系、甜美與強勢並存的娃娃感（QOOZA 官方分類頁＋官方新聞稿） | 暗黑系、哥德、亞文化、制服感（女僕/水手領款） | 2026-12-22 |
 | HONEY MEW | honeymew_official | 全骨格都可愛、女僕咖啡製作團隊（官方新聞稿轉載） | 量產型、甜妹、制服感（女僕款） | 2026-12-23 |
 | Chalmiere | chalmiere_official | axes femme kawaii 改名，洛麗塔風格日常化、蕾絲刺繡蝴蝶結（官方發布新聞稿） | 洛麗塔、甜妹、森系（依商品） | 2026-12-26 |
@@ -72,4 +72,4 @@
 | mélumie | melumie_official_ | 待查（NOÉMIE 旗下衍生品牌，本體官方概念文 2026-12-28 查不到，不直接套母牌定位） | | |
 | Pal elfy | palelfy_official | BUZZWIT 首個地雷系品牌，「穿喜歡的、做喜歡的自己」、女孩的真實衣櫃（品牌資料庫引官方概念） | 地雷系、量產型（依商品）、甜妹 | 2026-12-28 |
 | AS KNOW AS PINKY | asknowaspinky | 模式與休閒為軸、用顏色素材玩混搭，擅長疊穿（官網品牌頁：流行を取り入れたレイヤードコーデ、モード＆カジュアルを軸に色や素材で楽しむミックススタイル） | 疊穿日系、甜妹、清楚系（依商品，不直接貼量產型） | 2026-12-28 |
-| LIZ LISA | lizlisa_official_japan | 待查（2026-12-29 新增，待官網概念文複核，不先套詞） | | |
+| LIZ LISA | lizlisa_official_japan | 法式少女感混量產型/地雷系元素、大蝴蝶結寶石黑粉配色（品牌路線分析文，非官方概念文，待官網複核） | 甜妹、量產型、地雷系（依商品） | 2026-12-29 |
